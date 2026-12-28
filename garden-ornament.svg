@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="510" viewBox="0 0 370 510">
+ <defs>
+  <linearGradient id="leaf" x2="84%" y2="100%">
+   <stop stop-color="#b5cf56"/><stop offset=".54" stop-color="#709746"/><stop offset="1" stop-color="#37685d"/>
+  </linearGradient>
+  <linearGradient id="iris" x2="80%" y2="100%">
+   <stop stop-color="#424478"/><stop offset=".58" stop-color="#706092"/><stop offset="1" stop-color="#9d6580"/>
+  </linearGradient>
+  <linearGradient id="ochre" x2="80%" y2="100%">
+   <stop stop-color="#eac55e"/><stop offset="1" stop-color="#b96e3d"/>
+  </linearGradient>
+  <g id="blade">
+   <path d="M0 0C9-21 17-52 57-63 49-41 54-19 0 0Z" fill="url(#leaf)"/>
+   <path d="M3-3Q21-33 47-49" fill="none" stroke="#dce390" stroke-width="1.6" opacity=".8"/>
+  </g>
+  <g id="flower">
+   <path d="M0 0C-28-14-33-47-21-66-7-60-3-41 0-19 1-42 10-69 27-72 38-42 16-12 0 0Z" fill="url(#iris)"/>
+   <path d="M0 0C-25 5-49-9-53-31-30-35-16-16 0 0 10-25 31-37 53-32 48-10 26 5 0 0Z" fill="url(#iris)"/>
+   <path d="M-39-24Q-17-15-2-2M3-4Q17-17 39-24M3-7Q13-33 23-54" fill="none" stroke="#d9be83" stroke-width="1.4" opacity=".65"/>
+   <path d="M-9-5Q-1-17 9-5L0 6Z" fill="url(#ochre)"/>
+  </g>
+ </defs>
+ <g fill="none" stroke-linecap="round">
+  <path d="M5 506C48 479 35 445 70 385 97 338 143 337 158 275 172 219 153 207 190 156 208 132 234 110 247 72" stroke="#517b55" stroke-width="5"/>
+  <path d="M67 391C106 389 148 401 185 360 207 335 205 310 242 294" stroke="#6b9258" stroke-width="3"/>
+  <path d="M158 273C127 237 78 250 77 207 76 189 90 177 101 168" stroke="#789951" stroke-width="3"/>
+  <path d="M110 349C112 319 75 304 49 319 16 337 32 379 52 362 64 351 58 341 46 342" stroke="#bf843d" stroke-width="3"/>
+  <path d="M178 177C168 141 193 110 214 121 230 130 220 145 210 137" stroke="#d3a84f" stroke-width="2.6"/>
+  <path d="M185 360C223 363 248 350 255 328 260 313 273 306 283 312" stroke="#d3a84f" stroke-width="2.8"/>
+ </g>
+ <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#blade" transform="translate(49 434) rotate(-94) scale(.84)"/>
+ <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#blade" transform="translate(60 407) rotate(33) scale(.93)"/>
+ <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#blade" transform="translate(124 331) rotate(-90) scale(.68)"/>
+ <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#blade" transform="translate(155 292) rotate(19) scale(.83)"/>
+ <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#blade" transform="translate(166 228) rotate(12) scale(.97)"/>
+ <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#blade" transform="translate(198 152) rotate(-91) scale(.57)"/>
+ <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#blade" transform="translate(213 124) rotate(36) scale(.72)"/>
+ <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#flower" transform="translate(246 77) rotate(22) scale(.93)"/>
+ <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#flower" transform="translate(103 169) rotate(-38) scale(.67)"/>
+ <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#flower" transform="translate(242 295) rotate(37) scale(.7)"/>
+ <g fill="url(#ochre)">
+  <circle cx="65" cy="266" r="6"/><circle cx="49" cy="278" r="3.5"/>
+  <circle cx="132" cy="190" r="4.5"/><circle cx="176" cy="80" r="5.5"/>
+  <circle cx="282" cy="128" r="6"/><circle cx="300" cy="116" r="3.5"/>
+  <circle cx="300" cy="267" r="5"/><circle cx="117" cy="428" r="5.5"/>
+ </g>
+</svg>
